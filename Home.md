@@ -1,3 +1,7 @@
+# 下载
+
+https://github.com/chenjw/textimage/downloads
+
 <p><font color=red>这个java库可以用来根据动态的文字生成相应的图片，并可以自定义配置字体、颜色、尺寸、背景、对齐方式等样式。</font></p>
 
 <p><font color=red>目前主要用在下面这些场景</font></p>
