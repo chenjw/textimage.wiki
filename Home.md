@@ -8,6 +8,6 @@
 
 <p><font color=red>为了减少页面产生的http请求，一个页面中的这些图片块可以紧凑的放在一张图片中，使用时通过</font></p>
 
-> <![CDATA[<p style="background-image:url(pic0.png);background-position:-311px -66px;width:120px;height:22px;"></p>]]>
+<![CDATA[<p style="background-image:url(pic0.png);background-position:-311px -66px;width:120px;height:22px;"></p>]]>
 
 <p><font color=red>的方式取中间一块展示。</font></p>
