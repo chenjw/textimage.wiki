@@ -1,4 +1,4 @@
-# 下载
+## 下载
 
 https://github.com/chenjw/textimage/downloads
 
@@ -7,7 +7,7 @@ https://github.com/chenjw/textimage/downloads
 <p><font color=red>目前主要用在下面这些场景</font></p>
 
 
-## 功能1：敏感数据图片化，增加爬取难度。</p>
+### 功能1：敏感数据图片化，增加爬取难度。</p>
 
 <p><font color=red>下面是展示效果</font></p>
 
@@ -24,7 +24,7 @@ https://github.com/chenjw/textimage/downloads
 <p><font color=red>的方式取中间一块展示。</font></p>
 
 
-## 功能2：防止更改的套打</p>
+### 功能2：防止更改的套打</p>
 
 <p><font color=red>套打是指在固定的背景图上指定的位置填充动态的内容打印出来</font></p>
 
