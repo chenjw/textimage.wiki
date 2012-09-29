@@ -2,7 +2,7 @@
 <p>敏感数据图片化，增加爬取难度。</p>
 
 展示效果：
-![展示效果](http://photo.56.com/album/index.php?do=getOrginalImg&pid=1239883304)
+![aaa](http://photo.56.com/album/index.php?do=getOrginalImg&pid=1239883304)
 
 
 图中红框部分内容，为了反爬取，实际上显示的下面这张图片。
