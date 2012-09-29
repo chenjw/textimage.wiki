@@ -3,7 +3,7 @@
 
 ![展示效果](http://m.p312.56.com/photo2video/upImg/d1/43/84/orgin_xl-95903708_5066a8dce34f3973.jpg)
 
-<p color="red">图中红框部分内容，为了反爬取，实际上显示的下面这张图片。</p>
+<p class="font-color:red">图中红框部分内容，为了反爬取，实际上显示的下面这张图片。</p>
 
 ![原图片](http://l.p312.56.com/photo2video/upImg/d1/43/84/orgin_xl-95903708_5066a8bdce31751.jpg)
 
