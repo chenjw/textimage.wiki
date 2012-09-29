@@ -1,5 +1,7 @@
 ## 功能1：敏感数据图片化，增加爬取难度。</p>
 
+<p><font color=red>下面是展示效果</font></p>
+
 ![展示效果](http://m.p312.56.com/photo2video/upImg/d1/43/84/orgin_xl-95903708_5066a8dce34f3973.jpg)
 
 <p><font color=red>图中红框部分内容，为了反爬取，实际上显示的下面这张图片。</font></p>
